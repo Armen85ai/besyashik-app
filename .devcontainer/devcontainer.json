@@ -1,0 +1,5 @@
+{
+  "name": "Besyashik App",
+  "image": "mcr.microsoft.com/devcontainers/flutter:latest",
+  "features": {}
+}
